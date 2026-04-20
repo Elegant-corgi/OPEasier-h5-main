@@ -1,0 +1,29 @@
+.quill-wrapper {
+  //   height: 400px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.quill-wrapper .ql-toolbar {
+  flex-shrink: 0;
+}
+
+.quill-wrapper .ql-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.quill-wrapper .ql-editor {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 40px; /* 防止滚动时底部被遮 */
+}
+.ql-editor {
+  -webkit-user-select: text;
+  user-select: text;
+  touch-action: manipulation;
+}

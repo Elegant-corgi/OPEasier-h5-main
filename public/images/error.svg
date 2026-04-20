@@ -1,0 +1,20 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="200" height="200" fill="#fef2f2" rx="12"/>
+  
+  <!-- 破碎的文件图标 -->
+  <g transform="translate(100, 85)">
+    <!-- 文件主体碎片 -->
+    <rect x="-20" y="-15" width="15" height="20" fill="#e5e7eb" transform="rotate(-15 -12.5 -5)"/>
+    <rect x="-5" y="-18" width="15" height="20" fill="#d1d5db" transform="rotate(10 2.5 -8)"/>
+    <rect x="10" y="-12" width="15" height="20" fill="#e5e7eb" transform="rotate(-8 17.5 -2)"/>
+    
+    <!-- 感叹号警告 -->
+    <circle cx="0" cy="15" r="18" fill="#fbbf24"/>
+    <rect x="-2" y="5" width="4" height="12" fill="white" rx="2"/>
+    <circle cx="0" cy="21" r="2" fill="white"/>
+  </g>
+  
+  <!-- 文字 -->
+  <text x="100" y="145" text-anchor="middle" font-family="system-ui" font-size="14" fill="#991b1b">上传失败</text>
+</svg>
