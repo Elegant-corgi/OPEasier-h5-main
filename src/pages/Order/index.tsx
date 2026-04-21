@@ -436,6 +436,29 @@ const OrderList: React.FC = () => {
           />
           {/* 筛选按钮 */}
           <div
+            onClick={() => {
+              navigate("/home/order/kanban");
+            }}
+            style={{
+              position: "absolute",
+              right: 94,
+              top: "50%",
+              transform: "translateY(-50%)",
+              display: "flex",
+              alignItems: "center",
+              gap: 4,
+              padding: "6px 12px",
+              backgroundColor: "#f5f5f5",
+              borderRadius: 16,
+              cursor: "pointer",
+              fontSize: 13,
+              color: "#3b82f6",
+              fontWeight: 500,
+            }}
+          >
+            <span>统计</span>
+          </div>
+          <div
             onClick={() => setFilterPopupVisible(true)}
             style={{
               position: "absolute",

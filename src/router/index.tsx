@@ -8,6 +8,7 @@ import LoginComponent from "@/pages/Login";
 import OrderComponent from "@/pages/Order";
 import CreateOrderComponent from "@/pages/Order/components/CreateOrder";
 import DetailOrderComponent from "@/pages/Order/components/DetailOrder";
+import WorkOrderKanbanComponent from "@/pages/Order/components/Kanban";
 import OrderOperation from "@/pages/Order/components/OrderOperation";
 import NoPermisssion from "@/pages/permission/403";
 import Profile from "@/pages/Profile";
@@ -38,6 +39,10 @@ export default [
   {
     path: "/home/order/detail",
     element: <DetailOrderComponent />,
+  },
+  {
+    path: "/home/order/kanban",
+    element: <WorkOrderKanbanComponent />,
   },
   {
     path: "/home/order/operation",
