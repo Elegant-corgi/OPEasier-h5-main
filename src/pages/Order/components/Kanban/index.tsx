@@ -22,6 +22,7 @@ const PIE_COLORS = [
 type KanbanInfoExt = API.KanbanInfo & {
   countWorkOrderExpired?: number;
   pieExpiredWorkOrderType?: API.PieData[];
+  pieWorkOrderCustomer?: API.PieData[];
 };
 
 type PieItem = {
@@ -166,7 +167,7 @@ const PieChart: React.FC<{
 };
 
 const PieSection: React.FC<{
-  badgeType: "danger" | "primary";
+  badgeType: "danger" | "primary" | "warning";
   data?: API.PieData[];
   title: string;
 }> = ({ badgeType, data, title }) => {
@@ -353,6 +354,11 @@ const WorkOrderKanbanComponent: React.FC = () => {
                 badgeType="danger"
                 data={kanbanData.pieExpiredWorkOrderType}
                 title={`超时工单：${Number(kanbanData.countWorkOrderExpired || 0)}个`}
+              />
+              <PieSection
+                badgeType="warning"
+                data={kanbanData.pieWorkOrderCustomer}
+                title="客户分布"
               />
             </>
           )}
